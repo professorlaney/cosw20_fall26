@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta http-equiv="X-UA-Compatible" content="ie=edge" />
+    <title>Study Room Survey</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header>
+      <h1 id="title">Study Room Survey</h1>
+    </header>
+    <main>
+      <img
+        src="https://images.pexels.com/photos/23073436/pexels-photo-23073436.jpeg"
+        alt="A study room featuring books and a table and chair."
+      />
+      <p id="description">
+        Please complete this survey to help us better understand student needs
+        on campus. What is most important to you in an ideal room for studying
+        that you can check out in the library?
+      </p>
+      <form method="post" action="" id="survey-form">
+        <p>
+          <label for="name" id="name-label">First and Last Name:</label><br />
+          <input
+            placeholder="Enter your first and last name"
+            type="text"
+            id="name"
+            required
+          />
+        </p>
+        <p>
+          <label for="email" id="email-label">Email Address:</label><br />
+          <input
+            placeholder="Enter a valid email address"
+            type="email"
+            name="email"
+            id="email"
+            required
+          />
+        </p>
+        <p>
+          <label for="number" id="number-label">How old are you?</label>
+          <input
+            placeholder="Enter your age 13-105"
+            type="number"
+            min="13"
+            max="105"
+            id="number"
+          />
+        </p>
+        <p>
+          <label for="dropdown">What degree are you pursuing?</label>
+          <select id="dropdown" name="degree_type">
+            <option value="">Select One</option>
+            <option value="certificate">Certificate</option>
+            <option value="associate">Associate Degree</option>
+            <option value="bachelors">Bachelor Degree</option>
+            <option value="enrichment">Personal Enrichment</option>
+            <option value="none">Other/None of the above</option>
+          </select>
+        </p>
+        <p>
+          How far do you live from campus?<br />
+          <input type="radio" id="0-5" name="distance" value="0-5" />
+          <label for="0-5">0 to 5 miles</label><br />
+          <input type="radio" id="5-10" name="distance" value="5-10" />
+          <label for="5-10">5 to 10 miles</label><br />
+          <input type="radio" id="over10" name="distance" value="over10" />
+          <label for="over10">10+ miles</label>
+        </p>
+        <p>
+          Which of these items would you like to see in a study room?<br />(select
+          as many as you'd like)<br />
+          <input type="checkbox" id="study1" name="study1" value="Computer" />
+          <label for="study1">Computer</label><br />
+          <input type="checkbox" id="study2" name="study2" value="Printer" />
+          <label for="study2">Printer</label><br />
+          <input type="checkbox" id="study3" name="study3" value="Stuffy" />
+          <label for="study3">Stuffy</label><br />
+          <input type="checkbox" id="study4" name="study4" value="Beverages" />
+          <label for="study4">Beverages</label><br />
+          <input type="checkbox" id="study5" name="study5" value="Couch" />
+          <label for="study5">Couch</label>
+        </p>
+        <p>Any other comments?<br /><textarea></textarea></p>
+        <p><input id="submit" type="submit" /></p>
+      </form>
+    </main>
+    <footer>
+      <p>Dena L. Sept 2026 COSW 20 Web Project 1</p>
+    </footer>
+  </body>
+</html>
